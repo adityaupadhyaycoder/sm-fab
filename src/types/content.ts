@@ -4,6 +4,8 @@ export type Service = {
   title: string;
   description: string;
   href: string;
+  image: string;
+  imageAlt: string;
 };
 
 export type TrustMetric = {

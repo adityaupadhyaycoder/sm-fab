@@ -10,7 +10,7 @@ function SocialIcon({ type }: { type: "facebook" | "twitter" | "linkedin" | "ins
 
 export function Footer() {
   return (
-    <footer className="mt-16 border-t border-white/20 bg-[#0b1830] text-white">
+    <footer className="border-t border-white/20 bg-[#0b1830] text-white">
       <div className="container mx-auto px-6 lg:px-10 py-12">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-center pb-10 border-b border-white/15">
           <div className="max-w-2xl">

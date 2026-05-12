@@ -6,7 +6,7 @@ export function CtaSection() {
       <div className="container mx-auto px-6 lg:px-10 relative z-10 text-center">
         <h2 className="font-display-xl text-heading-lg text-ember-orange uppercase mb-md reveal">Ready to Discuss Your Project?</h2>
         <p className="text-surface-container-low text-body-lg mb-xl max-w-2xl mx-auto reveal">
-          Call now for urgent work or request a quote and we will respond within 4 business hours.
+          Need urgent support or bespoke custom metalwork? Call now or request a quote, and we will guide you on the best next step within 4 business hours.
         </p>
         <div className="flex flex-col sm:flex-row justify-center gap-md reveal">
           <a href="#quote" className="px-xl py-md bg-ember-orange text-white font-label-caps uppercase clipped-corner text-lg hover:bg-molten-amber transition-all">

@@ -1,3 +1,5 @@
+import { useState } from "react";
+
 const FAQ_ITEMS = [
   {
     question: "What types of projects do you usually take on?",
@@ -27,6 +29,8 @@ const FAQ_ITEMS = [
 ];
 
 export function FaqSection() {
+  const [openIndex, setOpenIndex] = useState<number | null>(0);
+
   return (
     <section className="py-xl bg-surface" id="faq">
       <div className="container mx-auto px-6 lg:px-10">
@@ -37,22 +41,39 @@ export function FaqSection() {
         </p>
 
         <div className="space-y-3">
-          {FAQ_ITEMS.map((item) => (
-            <details
-              key={item.question}
-              className="group border border-outline-variant bg-surface open:bg-surface-container-low transition-colors"
-            >
-              <summary className="list-none cursor-pointer px-5 py-4 flex items-center justify-between gap-4">
-                <span className="font-heading-md text-primary uppercase">{item.question}</span>
-                <span className="text-2xl leading-none text-ember-orange transition-transform group-open:rotate-45" aria-hidden="true">
-                  +
-                </span>
-              </summary>
-              <div className="px-5 pb-5 text-on-surface-variant">
-                <p>{item.answer}</p>
-              </div>
-            </details>
-          ))}
+          {FAQ_ITEMS.map((item, index) => {
+            const isOpen = openIndex === index;
+
+            return (
+              <article
+                key={item.question}
+                className={`rounded-2xl overflow-hidden border border-outline-variant transition-colors ${isOpen ? "bg-surface-container-low" : "bg-surface"}`}
+              >
+                <button
+                  type="button"
+                  className="w-full cursor-pointer px-5 py-4 flex items-center justify-between gap-4 text-left"
+                  onClick={() => setOpenIndex(isOpen ? null : index)}
+                  aria-expanded={isOpen}
+                  aria-controls={`faq-panel-${index}`}
+                >
+                  <span className="font-heading-md text-primary uppercase">{item.question}</span>
+                  <span className="text-2xl leading-none text-ember-orange" aria-hidden="true">
+                    {isOpen ? "−" : "+"}
+                  </span>
+                </button>
+                <div
+                  id={`faq-panel-${index}`}
+                  className={`grid transition-[grid-template-rows,opacity] duration-300 ease-out ${isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"}`}
+                >
+                  <div className="overflow-hidden">
+                    <div className="px-5 pb-5 text-on-surface-variant">
+                      <p>{item.answer}</p>
+                    </div>
+                  </div>
+                </div>
+              </article>
+            );
+          })}
         </div>
       </div>
     </section>

@@ -21,7 +21,7 @@ export const NAV_ITEMS: NavItem[] = [
   { label: "Services", href: "#services" },
   { label: "Projects", href: "#projects" },
   { label: "Process", href: "#process" },
-  { label: "Contact", href: "#quote" },
+  { label: "FAQ", href: "#faq" },
 ];
 
 export const TRUST_METRICS: TrustMetric[] = [
@@ -37,30 +37,48 @@ export const SERVICES: Service[] = [
     description:
       "Fabrication and installation support for commercial and industrial steelwork built to project tolerances.",
     href: "#quote",
+    image: "/project-01.png",
+    imageAlt: "Structural steel beams and framework prepared for installation",
   },
   {
     title: "On-Site Welding",
     description:
       "Rapid-response repair and welding for operational sites where downtime and safety are critical.",
     href: "#quote",
+    image: "/project-02.png",
+    imageAlt: "Welder performing on-site fabrication work with active sparks",
   },
   {
     title: "Custom Metalwork",
     description:
       "Bespoke stairs, gates, railings, and fabricated components for builders, developers, and facilities teams.",
     href: "#quote",
+    image: "/project-03.png",
+    imageAlt: "Precision-crafted custom metal component in a workshop",
   },
   {
     title: "Industrial Repairs",
     description:
       "Replacement and reinforcement work for worn, failed, or damaged steel components in heavy-use environments.",
     href: "#quote",
+    image: "/project-04.png",
+    imageAlt: "Industrial machinery component undergoing repair and restoration",
   },
   {
     title: "Fabrication Drawings Support",
     description:
       "Practical pre-fabrication review to align technical requirements, lead times, and delivery expectations.",
     href: "#quote",
+    image: "https://images.unsplash.com/photo-1518773553398-650c184e0bb3?auto=format&fit=crop&w=1600&q=80",
+    imageAlt: "Engineer reviewing fabrication drawings and CAD models on screen",
+  },
+  {
+    title: "Machining and Finishing",
+    description:
+      "High-accuracy machining followed by finishing treatments to improve fit, performance, and long-term durability.",
+    href: "#quote",
+    image: "https://images.unsplash.com/photo-1565071559227-20ab25b7685e?auto=format&fit=crop&w=1600&q=80",
+    imageAlt: "CNC machining tool finishing a metal workpiece",
   },
 ];
 
@@ -128,19 +146,23 @@ export const TESTIMONIALS: Testimonial[] = [
 
 export const PROCESS_STEPS: ProcessStep[] = [
   {
-    title: "1. Initial Enquiry",
+    title: "Initial Enquiry",
     description: "Share your scope, location, and timeline. We confirm fit and next steps quickly.",
   },
   {
-    title: "2. Site Visit or Review",
+    title: "Site Visit or Review",
     description: "We review drawings or site conditions to define practical fabrication requirements.",
   },
   {
-    title: "3. Fabrication and Delivery",
+    title: "Fabrication and Delivery",
     description: "Work is fabricated to agreed tolerances with clear communication on lead time.",
   },
   {
-    title: "4. Installation and Handover",
+    title: "Installation and Handover",
     description: "On-site support and final sign-off to ensure the package is completed correctly.",
+  },
+  {
+    title: "Aftercare and Optimisation",
+    description: "We stay available for adjustments, additional scope, and ongoing support as your project evolves.",
   },
 ];
