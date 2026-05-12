@@ -1,3 +1,5 @@
+"use client";
+
 import {
   EMAIL,
   INSTAGRAM_HANDLE,
@@ -7,6 +9,7 @@ import {
   WHATSAPP_DISPLAY,
   WHATSAPP_URL,
 } from "@/data/content";
+import { useState } from "react";
 
 type ContactItem = {
   label: string;
@@ -56,26 +59,38 @@ function ContactIcon({ icon }: { icon: ContactItem["icon"] }) {
 }
 
 export function FloatingContactRail() {
+  const [open, setOpen] = useState(false);
+
   return (
-    <aside className="fixed right-0 top-1/2 -translate-y-1/2 z-[60] hidden md:flex flex-col gap-2">
-      {CONTACT_ITEMS.map((item) => (
+    <aside className="fixed right-4 bottom-[70px] z-[60] hidden md:flex flex-col items-end gap-2">
+      {CONTACT_ITEMS.map((item, index) => (
         <a
           key={item.label}
           href={item.href}
           target={item.href.startsWith("http") ? "_blank" : undefined}
           rel={item.href.startsWith("http") ? "noreferrer" : undefined}
-          className="group flex items-center justify-end"
+          className={`group flex items-center justify-end transition-all duration-300 ${open ? "pointer-events-auto opacity-100 translate-y-0" : "pointer-events-none opacity-0 translate-y-6"}`}
+          style={{ transitionDelay: open ? `${index * 40}ms` : "0ms" }}
           aria-label={`${item.label}: ${item.value}`}
         >
-          <span className={`max-w-0 overflow-hidden whitespace-nowrap text-white h-12 flex flex-col justify-center px-0 leading-tight transition-all duration-300 group-hover:max-w-[260px] group-hover:px-4 ${item.bgClass}`}>
+          <span className={`max-w-0 overflow-hidden whitespace-nowrap text-white h-12 rounded-l-full flex flex-col justify-center px-0 leading-tight transition-all duration-300 group-hover:max-w-[260px] group-hover:px-4 group-focus-within:max-w-[260px] group-focus-within:px-4 ${item.bgClass}`}>
             <span className="font-label-caps uppercase tracking-wider text-[10px] text-white/70">{item.label}</span>
             <span className="text-xs">{item.value}</span>
           </span>
-          <span className={`h-12 w-12 flex items-center justify-center text-white ${item.bgClass}`}>
+          <span className={`h-12 w-12 rounded-full group-hover:rounded-l-none group-hover:rounded-r-full group-focus-within:rounded-l-none group-focus-within:rounded-r-full group-hover:-ml-px group-focus-within:-ml-px flex items-center justify-center text-white shadow-xl ${item.bgClass}`}>
             <ContactIcon icon={item.icon} />
           </span>
         </a>
       ))}
+
+      <button
+        type="button"
+        onClick={() => setOpen((prev) => !prev)}
+        className={`h-14 w-14 rounded-full bg-ember-orange text-white shadow-2xl border border-white/20 flex items-center justify-center ${open ? "" : "attention-border"}`}
+        aria-label={open ? "Close contact options" : "Open contact options"}
+      >
+        <span className="text-3xl leading-none">{open ? "×" : "?"}</span>
+      </button>
     </aside>
   );
 }

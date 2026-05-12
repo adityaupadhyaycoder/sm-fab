@@ -5,6 +5,7 @@ import { Footer } from "@/components/layout/Footer";
 import { MobileSupportFab } from "@/components/layout/MobileSupportFab";
 import { Navbar } from "@/components/layout/Navbar";
 import { CtaSection } from "@/components/sections/CtaSection";
+import { FaqSection } from "@/components/sections/FaqSection";
 import { HeroSection } from "@/components/sections/HeroSection";
 import { ProcessSection } from "@/components/sections/ProcessSection";
 import { ProjectsSection } from "@/components/sections/ProjectsSection";
@@ -30,9 +31,10 @@ export default function HomePage() {
         <WhoWeServeSection />
         <ServicesSection />
         <WhyUsSection />
-        <ProjectsSection />
-        <TestimonialsSection />
         <ProcessSection />
+        <ProjectsSection />
+        <FaqSection />
+        <TestimonialsSection />
         <QuoteSection />
         <CtaSection />
       </main>

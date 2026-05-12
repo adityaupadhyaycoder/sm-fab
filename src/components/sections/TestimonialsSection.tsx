@@ -146,7 +146,7 @@ export function TestimonialsSection() {
   const active = TESTIMONIALS[activeIndex];
 
   return (
-    <section id="testimonials" aria-label="Technical Results Testimonials">
+    <section className="bg-[#0f1d39]" id="testimonials" aria-label="Technical Results Testimonials">
       <div className="stage">
         <div className="section">
           <h1 className="title">

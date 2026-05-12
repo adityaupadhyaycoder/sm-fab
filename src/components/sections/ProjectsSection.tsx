@@ -3,12 +3,12 @@ import { PROJECTS } from "@/data/content";
 
 export function ProjectsSection() {
   return (
-    <section className="py-xl bg-surface" id="projects">
+    <section className="py-xl bg-[#0f1d39]" id="projects">
       <div className="container mx-auto px-6 lg:px-10">
         <div className="flex items-end justify-between gap-4 mb-lg">
           <div>
             <p className="font-label-caps text-ember-orange uppercase tracking-[0.2em] mb-sm">Project Gallery</p>
-            <h2 className="font-heading-lg text-primary uppercase">Recent Work Across Key Sectors</h2>
+            <h2 className="font-heading-lg text-white uppercase">Recent Work Across Key Sectors</h2>
           </div>
         </div>
 

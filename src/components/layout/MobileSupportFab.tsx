@@ -45,7 +45,7 @@ export function MobileSupportFab() {
         <button
           type="button"
           onClick={() => setOpen((prev) => !prev)}
-          className="h-14 w-14 rounded-full bg-ember-orange text-white shadow-2xl border border-white/20 flex items-center justify-center"
+          className={`h-14 w-14 rounded-full bg-ember-orange text-white shadow-2xl border border-white/20 flex items-center justify-center ${open ? "" : "attention-border"}`}
           aria-label={open ? "Close support options" : "Open support options"}
         >
           <span className="text-2xl leading-none">{open ? "×" : "?"}</span>
