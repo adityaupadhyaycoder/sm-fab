@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="900" viewBox="0 0 1400 900">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1a1a1a"/>
+      <stop offset="100%" stop-color="#3f3f3f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1400" height="900" fill="url(#g)"/>
+  <circle cx="1080" cy="210" r="160" fill="#f6a04d" opacity="0.25"/>
+  <g stroke="#ffffff" stroke-opacity="0.4" stroke-width="4">
+    <line x1="80" y1="760" x2="1320" y2="760"/>
+    <line x1="80" y1="700" x2="1320" y2="700"/>
+    <line x1="80" y1="640" x2="1320" y2="640"/>
+  </g>
+  <text x="70" y="140" fill="#f6a04d" font-size="46" font-family="Arial" letter-spacing="6">ON-SITE WELDING</text>
+  <text x="70" y="210" fill="#ffffff" font-size="32" font-family="Arial">Emergency Shutdown Repair</text>
+</svg>
