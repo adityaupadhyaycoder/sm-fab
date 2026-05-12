@@ -122,4 +122,4 @@ export function ProcessSection() {
       </div>
     </section>
   );
-} 
+}
