@@ -2,6 +2,7 @@
 
 import { EMAIL, PHONE_DISPLAY, PHONE_HREF } from "@/data/content";
 import { FormEvent, useState } from "react";
+import { SectionHeading } from "@/components/sections/SectionHeading";
 
 type FormState = {
   name: string;
@@ -84,11 +85,11 @@ export function QuoteSection() {
       <div className="container mx-auto px-6 lg:px-10">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12 items-start">
           <div className="reveal">
-            <h2 className="font-heading-lg text-primary uppercase mb-1">Request A Quote</h2>
-            <p className="font-label-caps text-primary uppercase tracking-wide mb-md">Tell Us What You Need</p>
-            <p className="text-on-surface-variant text-body-lg leading-[1.6] max-w-[560px]">
-              Share your project details and we will respond within 4 business hours.
-            </p>
+            <SectionHeading
+              eyebrow="Request A Quote"
+              title="Tell Us What You Need"
+              description="Share your project details and we will respond within 4 business hours."
+            />
 
             <div className="mt-8 rounded-2xl border border-outline-variant bg-white p-6 sm:p-7 shadow-[0_10px_32px_rgba(8,17,36,0.08)]">
               <p className="font-heading-md text-primary uppercase mb-4">Direct Contact</p>

@@ -1,16 +1,17 @@
 import Image from "next/image";
 import { PROJECTS } from "@/data/content";
+import { SectionHeading } from "@/components/sections/SectionHeading";
 
 export function ProjectsSection() {
   return (
     <section className="py-xl bg-[#0f1d39]" id="projects">
       <div className="container mx-auto px-6 lg:px-10">
-        <div className="flex items-end justify-between gap-4 mb-lg">
-          <div>
-            <p className="font-label-caps text-ember-orange uppercase tracking-[0.2em] mb-sm">Project Gallery</p>
-            <h2 className="font-heading-lg text-white uppercase">Recent Work Across Key Sectors</h2>
-          </div>
-        </div>
+        <SectionHeading
+          eyebrow="Project Gallery"
+          title="Recent Work Across Key Sectors"
+          description="A snapshot of fabricated and installed work delivered across commercial and industrial project environments."
+          theme="dark"
+        />
 
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {PROJECTS.map((project) => (

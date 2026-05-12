@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { SectionHeading } from "@/components/sections/SectionHeading";
 
 const segments = [
   {
@@ -19,8 +20,12 @@ export function WhoWeServeSection() {
   return (
     <section className="py-xl bg-[#0f1d39] text-white" id="who-we-serve">
       <div className="container mx-auto px-6 lg:px-10">
-        <p className="font-label-caps text-molten-amber tracking-[0.18em] uppercase mb-sm">Who We Serve</p>
-        <h2 className="font-heading-lg uppercase mb-lg">Built For Real Project Teams</h2>
+        <SectionHeading
+          eyebrow="Who We Serve"
+          title="Built For Real Project Teams"
+          description="We support contractors, builders, and operators with fabrication solutions tailored to real site and delivery constraints."
+          theme="dark"
+        />
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 items-stretch">
           <div className="lg:col-span-4 space-y-4">

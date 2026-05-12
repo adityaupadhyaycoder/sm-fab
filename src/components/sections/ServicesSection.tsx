@@ -1,15 +1,17 @@
 import Image from "next/image";
 import { SERVICES } from "@/data/content";
+import { SectionHeading } from "@/components/sections/SectionHeading";
 
 export function ServicesSection() {
   return (
     <section className="py-xl bg-surface" id="services">
       <div className="container mx-auto px-6 lg:px-10">
-        <p className="font-label-caps text-ember-orange uppercase tracking-[0.2em] mb-sm">Core Services</p>
-        <h2 className="font-heading-lg text-primary uppercase mb-md">Built Around Commercial Project Needs</h2>
-        <p className="text-on-surface-variant text-body-lg max-w-3xl mb-xl">
-          Practical fabrication, welding, repair, and custom support designed for live commercial and industrial project environments.
-        </p>
+        <SectionHeading
+          eyebrow="Core Services"
+          title="Built Around Commercial Project Needs"
+          description="Practical fabrication, welding, repair, and custom support designed for live commercial and industrial project environments."
+          className="mb-xl"
+        />
 
         <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
           {SERVICES.map((service) => (

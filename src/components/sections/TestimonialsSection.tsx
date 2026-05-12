@@ -2,6 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
+import { SectionHeading } from "@/components/sections/SectionHeading";
 
 // ─── Types ────────────────────────────────────────────────────────────────────
 
@@ -149,11 +150,12 @@ export function TestimonialsSection() {
     <section className="bg-[#0f1d39]" id="testimonials" aria-label="Technical Results Testimonials">
       <div className="stage">
         <div className="section">
-          <h1 className="title">
-            Technical Results
-            <br />
-            Testimonials
-          </h1>
+          <SectionHeading
+            eyebrow="Testimonials"
+            title="Technical Results from Real Projects"
+            description="See how commercial and industrial teams describe delivery quality, coordination, and measurable outcomes."
+            theme="dark"
+          />
 
           <div className="grid">
             {/* ── Left: Partners ───────────────────────────────────────── */}

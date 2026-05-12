@@ -1,4 +1,5 @@
 import { PROCESS_STEPS } from "@/data/content";
+import { SectionHeading } from "@/components/sections/SectionHeading";
 
 const STEP_THEME = [
   {
@@ -81,8 +82,11 @@ export function ProcessSection() {
   return (
     <section className="py-xl bg-surface" id="process">
       <div className="container mx-auto px-6 lg:px-10">
-        <p className="font-label-caps text-ember-orange uppercase tracking-[0.2em] mb-sm">How We Work</p>
-        <h2 className="font-heading-lg text-primary uppercase mb-lg">Clear Process from First Call to Handover</h2>
+        <SectionHeading
+          eyebrow="How We Work"
+          title="Clear Process from First Call to Handover"
+          description="A practical five-step delivery flow designed to keep scope, quality, and timeline aligned throughout your project."
+        />
 
         <ol className="relative reveal grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-5 gap-8 xl:gap-5">
           <div

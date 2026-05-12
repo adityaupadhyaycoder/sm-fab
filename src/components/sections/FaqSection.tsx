@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { SectionHeading } from "@/components/sections/SectionHeading";
 
 const FAQ_ITEMS = [
   {
@@ -34,11 +35,11 @@ export function FaqSection() {
   return (
     <section className="py-xl bg-surface" id="faq">
       <div className="container mx-auto px-6 lg:px-10">
-        <p className="font-label-caps text-ember-orange tracking-[0.18em] uppercase mb-sm">FAQ</p>
-        <h2 className="font-heading-lg text-primary uppercase mb-md">Answers For Project Teams</h2>
-        <p className="text-on-surface-variant max-w-3xl mb-lg">
-          Quick answers to the most common questions before starting fabrication, welding, or repair work.
-        </p>
+        <SectionHeading
+          eyebrow="FAQ"
+          title="Answers For Project Teams"
+          description="Quick answers to common questions before starting fabrication, welding, or repair work."
+        />
 
         <div className="space-y-3">
           {FAQ_ITEMS.map((item, index) => {
@@ -56,7 +57,7 @@ export function FaqSection() {
                   aria-expanded={isOpen}
                   aria-controls={`faq-panel-${index}`}
                 >
-                  <span className="font-heading-md text-primary uppercase">{item.question}</span>
+                  <span className="font-heading-md text-primary">{item.question}</span>
                   <span className="text-2xl leading-none text-ember-orange" aria-hidden="true">
                     {isOpen ? "−" : "+"}
                   </span>

@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { SectionHeading } from "@/components/sections/SectionHeading";
 
 type AdvantageItem = {
   text: string;
@@ -55,11 +56,13 @@ export function WhyUsSection() {
         <div className="overflow-hidden rounded-2xl border border-ember-orange/60 bg-gradient-to-br from-[#0d1b38] to-[#16346a] shadow-[0_20px_60px_rgba(3,8,20,0.35)]">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-0">
             <div className="reveal lg:col-span-6 px-7 py-9 sm:px-10 sm:py-10 lg:px-12 lg:py-12 flex flex-col">
-              <p className="font-label-caps text-molten-amber tracking-[0.18em] uppercase mb-sm">The Advantage</p>
-              <h2 className="font-heading-lg uppercase text-white mb-md">Why Teams Choose S Moat</h2>
-              <p className="text-white/85 text-body-lg max-w-2xl mb-lg">
-                Built for real project teams who need dependable communication, practical site support, and quality fabrication delivered on schedule.
-              </p>
+              <SectionHeading
+                eyebrow="The Advantage"
+                title="Why Teams Choose S Moat"
+                description="Built for project teams who need dependable communication, practical site support, and quality fabrication delivered on schedule."
+                theme="dark"
+                className="mb-lg"
+              />
 
               <ul className="space-y-5">
                 {ADVANTAGE_ITEMS.map((item) => (
